@@ -30,5 +30,5 @@ settings:
   mode: merge
   values:
     move_completed: /media/downloads/complete
-    move_completed_cats: "vr=/media/library/xbvr"
-    categories: "whisparr, vr"
+    move_completed_cats: "movies=/media/library/movies"
+    categories: "tv, movies"
